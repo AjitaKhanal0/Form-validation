@@ -6,8 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-  <script src="examformvali.js"></script>
-  <form action="validation.js" onsubmit="return Validation()">
+  <form onsubmit="return validateForm()">
     Username:<input type="text" id="name"><br><br>
     Password:<input type="password" id="password"><br><br>
     Confirm Password:<input type="password" id="cpassword"><br><br>
@@ -15,5 +14,8 @@
     Phone Number:<input type="number" id="phone"><br><br>
     <input type="submit" value="Login" name ="submit">
   </form>
+
+
+<script src="examformvali.js"></script>
 </body>
 </html>
